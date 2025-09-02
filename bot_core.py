@@ -18,9 +18,9 @@ load_dotenv()
 class BybitBot:
     def __init__(self):
         # Конфигурация (по умолчанию)
-        self.api_key = os.getenv('API_KEY', 'gFJSaCX63ufEsfPdxI')
-        self.api_secret = os.getenv('API_SECRET', 'jGxCCmDZXUdSi4jrTjrp6Eqk6jZG47lvJtQa')
-        self.admin_password = os.getenv('ADMIN_PASSWORD', 'admin123')
+        self.api_key = os.getenv('API_KEY', '')
+        self.api_secret = os.getenv('API_SECRET', '')
+        self.admin_password = os.getenv('ADMIN_PASSWORD', '')
         self.symbol = 'SOLUSDT'  # По умолчанию SOLUSDT
         self.n_percent = 5.0  # процент роста для продажи
         self.k_percent = 5.0  # процент падения для покупки
