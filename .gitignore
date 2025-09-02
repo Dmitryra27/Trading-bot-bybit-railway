@@ -1,0 +1,8 @@
+.gitignore
+.idea
+README.mu
+25_procent_bot_railwas.iml
+.env
+test*
+main_no.py
+main1.py

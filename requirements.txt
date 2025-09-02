@@ -1,0 +1,9 @@
+pybit
+uvicorn
+websockets
+fastapi
+python-dotenv
+python-multipart
+pandas
+numpy
+ta
